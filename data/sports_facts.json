@@ -1,0 +1,124 @@
+[
+  {
+    "sport": "Cricket",
+    "fact": "The first official Test cricket match was played in 1877 between Australia and England at the Melbourne Cricket Ground (MCG). Australia won by 45 runs."
+  },
+  {
+    "sport": "Cricket",
+    "fact": "The International Cricket Council (ICC) is the global governing body for cricket."
+  },
+  {
+    "sport": "Cricket",
+    "fact": "The ICC Cricket World Cup is played in the One Day International (ODI) format every four years."
+  },
+  {
+    "sport": "Cricket",
+    "fact": "A cricket team consists of 11 players."
+  },
+  {
+    "sport": "Cricket",
+    "fact": "A standard cricket pitch measures 22 yards (20.12 meters) between the wickets."
+  },
+  {
+    "sport": "Cricket",
+    "fact": "The Ashes is one of cricket's oldest rivalries, contested between England and Australia."
+  },
+  {
+    "sport": "Cricket",
+    "fact": "The Decision Review System (DRS) allows teams to challenge certain umpire decisions using technology."
+  },
+  {
+    "sport": "Cricket",
+    "fact": "The ICC Men's T20 World Cup is played in the Twenty20 format."
+  },
+  {
+    "sport": "Cricket",
+    "fact": "Sachin Tendulkar is the first player to score 100 international centuries."
+  },
+  {
+    "sport": "Cricket",
+    "fact": "Don Bradman finished his Test career with a batting average of 99.94."
+  },
+
+  {
+    "sport": "Football",
+    "fact": "The FIFA World Cup was first held in 1930. Uruguay hosted and won the inaugural tournament."
+  },
+  {
+    "sport": "Football",
+    "fact": "FIFA is the international governing body for association football."
+  },
+  {
+    "sport": "Football",
+    "fact": "A football team has 11 players on the field, including one goalkeeper."
+  },
+  {
+    "sport": "Football",
+    "fact": "A standard football match consists of two halves of 45 minutes each, excluding added time."
+  },
+  {
+    "sport": "Football",
+    "fact": "The offside rule is designed to prevent attacking players from gaining an unfair positional advantage."
+  },
+  {
+    "sport": "Football",
+    "fact": "The Ballon d'Or is one of football's most prestigious individual awards."
+  },
+  {
+    "sport": "Football",
+    "fact": "The UEFA Champions League is Europe's premier club football competition."
+  },
+  {
+    "sport": "Football",
+    "fact": "A red card results in a player being sent off for the remainder of the match."
+  },
+  {
+    "sport": "Football",
+    "fact": "VAR stands for Video Assistant Referee and assists officials in reviewing certain match decisions."
+  },
+  {
+    "sport": "Football",
+    "fact": "A penalty kick is taken from the penalty mark, 12 yards from the goal line."
+  },
+
+  {
+    "sport": "Badminton",
+    "fact": "The Badminton World Federation (BWF) is the international governing body for badminton."
+  },
+  {
+    "sport": "Badminton",
+    "fact": "The Thomas Cup is the world men's team badminton championship."
+  },
+  {
+    "sport": "Badminton",
+    "fact": "The Uber Cup is the world women's team badminton championship."
+  },
+  {
+    "sport": "Badminton",
+    "fact": "India won its first Thomas Cup title in 2022."
+  },
+  {
+    "sport": "Badminton",
+    "fact": "A badminton match is generally played as the best of three games."
+  },
+  {
+    "sport": "Badminton",
+    "fact": "Each game is played to 21 points using the rally scoring system."
+  },
+  {
+    "sport": "Badminton",
+    "fact": "PV Sindhu became India's first woman to win the BWF World Championships title in 2019."
+  },
+  {
+    "sport": "Badminton",
+    "fact": "Saina Nehwal became the first Indian badminton player to achieve the world number one ranking."
+  },
+  {
+    "sport": "Badminton",
+    "fact": "Lin Dan won two Olympic gold medals in men's singles badminton."
+  },
+  {
+    "sport": "Badminton",
+    "fact": "The shuttlecock can travel at speeds exceeding 400 km/h in professional badminton."
+  }
+]
